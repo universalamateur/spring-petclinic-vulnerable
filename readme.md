@@ -2,6 +2,10 @@ Vulnerable version of the venerable PetClinic
 
 # Spring PetClinic Sample Application [![Build Status](https://travis-ci.org/spring-projects/spring-petclinic.png?branch=master)](https://travis-ci.org/spring-projects/spring-petclinic/)
 
+![Project logo](./logo.png)
+
+[Lead repository on GitHub](https://github.com/universalamateur/spring-petclinic-vulnerable)
+
 ## Understanding the Spring Petclinic application with a few diagrams
 <a href="https://speakerdeck.com/michaelisvy/spring-petclinic-sample-application">See the presentation here</a>
 
